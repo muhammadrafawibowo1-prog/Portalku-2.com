@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #4d4c4c;
+    }
+
+    /* Navbar container */
+    .navbar {
+      background: #222;
+      padding: 15px 30px;
+      position: sticky; /* nempel di atas */
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* UL */
+    .navbar-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center; /* biar ke tengah */
+      gap: 30px;
+    }
+
+    /* LI */
+    .navbar-item {
+      display: inline;
+    }
+
+    /* Link */
+    .navbar-link {
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+      position: relative;
+      transition: 0.4s;
+    }
+
+    /* Hover efek pelangi animasi */
+    .navbar-link:hover {
+      background: linear-gradient(270deg,
+        red, orange, yellow, green, blue, indigo, violet, red
+      );
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbowFlow 3s ease infinite;
+    }
+
+    /* Teks H1 gradasi animasi */
+    h1 {
+      font-size: 30px;
+      font-weight: bold;
+      line-height: 1.5;
+      padding: 20px;
+
+      background: linear-gradient(270deg,
+        red, orange, yellow, green, blue, indigo, violet, red
+      );
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbowFlow 15s ease infinite;
+    }
+
+    @keyframes rainbowFlow {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <ul class="navbar-list">
+      <li class="navbar-item">
+        <a href="index.html" class="navbar-link">Home</a>
+      </li>
+      <li class="navbar-item">
+        <a href="about.html" class="navbar-link">About Me</a>
+      </li>
+      <li class="navbar-item">
+        <a href="contact.html" class="navbar-link">Contact Me</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Konten utama -->
+  <h1>
+    Saya adalah seseorang yang memiliki rasa ingin tahu tinggi dan senang bereksperimen dengan teknologi, terutama di bidang pemrograman, pembuatan game, serta dunia kreatif digital. Saya suka belajar hal baru, mengutak-atik ide menjadi sesuatu yang nyata, dan tidak takut mencoba hal berbeda. Bagi saya, proses belajar sama pentingnya dengan hasil akhir.
+    <br><br>
+    Selain itu, saya juga punya semangat untuk terus berkembang, berpikir ke depan, dan selalu mencari cara agar karya yang saya buat bermanfaat, unik, dan menyenangkan bagi orang lain.
+  </h1>
+
+</body>
+</html>
